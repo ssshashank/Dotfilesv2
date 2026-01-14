@@ -1,0 +1,119 @@
+# Catppuccin Mocha with transparent background
+# Based on your nvim config
+
+"ui.background" = {}
+"ui.background.separator" = { fg = "overlay1" }
+"ui.text" = { fg = "text" }
+"ui.text.focus" = { fg = "text" }
+"ui.menu" = { fg = "text" }
+"ui.menu.selected" = { fg = "text", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "overlay1" }
+"ui.linenr" = { fg = "overlay1" }
+"ui.linenr.selected" = { fg = "text", modifiers = ["bold"] }
+"ui.popup" = { fg = "text" }
+"ui.window" = { fg = "overlay1" }
+"ui.selection" = { bg = "surface1" }
+"ui.statusline" = { fg = "text" }
+"ui.statusline.inactive" = { fg = "overlay1" }
+"ui.statusline.normal" = { fg = "base", bg = "mauve" }
+"ui.statusline.insert" = { fg = "base", bg = "green" }
+"ui.statusline.select" = { fg = "base", bg = "yellow" }
+"ui.help" = { fg = "text" }
+"ui.cursor" = { modifiers = ["reversed"] }
+"ui.cursor.match" = { fg = "yellow", underline = { color = "yellow", style = "line" } }
+"ui.cursor.primary" = { modifiers = ["reversed", "slow_blink"] }
+"ui.cursor.secondary" = { modifiers = ["reversed"] }
+"ui.cursorline.primary" = { bg = "surface0" }
+"ui.cursorline.secondary" = { bg = "surface0" }
+"ui.cursorcolumn.primary" = { bg = "surface0" }
+"ui.cursorcolumn.secondary" = { bg = "surface0" }
+"ui.virtual.ruler" = { bg = "surface0" }
+"ui.virtual.whitespace" = { fg = "overlay1" }
+"ui.virtual.indent-guide" = { fg = "overlay1" }
+"ui.virtual.inlay-hint" = { fg = "overlay2" }
+"ui.virtual.inlay-hint.parameter" = { fg = "overlay2" }
+"ui.virtual.inlay-hint.type" = { fg = "overlay2" }
+"ui.virtual.wrap" = { fg = "overlay1" }
+"ui.virtual.jump-label" = { fg = "blue", modifiers = ["bold", "underlined"] }
+
+"comment" = { fg = "overlay2" }
+"variable" = { fg = "text" }
+"variable.other.member" = { fg = "teal" }
+"variable.builtin" = { fg = "red" }
+"variable.parameter" = { fg = "flamingo" }
+"constant" = { fg = "peach" }
+"constant.numeric" = { fg = "peach" }
+"constant.character.escape" = { fg = "peach" }
+"attribute" = { fg = "yellow" }
+"type" = { fg = "yellow" }
+"type.builtin" = { fg = "sky" }
+"string" = { fg = "green" }
+"function" = { fg = "mauve" }
+"function.builtin" = { fg = "peach" }
+"constructor" = { fg = "mauve" }
+"special" = { fg = "blue" }
+"keyword" = { fg = "blue" }
+"keyword.return" = { fg = "blue" }
+"label" = { fg = "mauve" }
+"namespace" = { fg = "blue" }
+"operator" = { fg = "sky" }
+"punctuation" = { fg = "overlay2" }
+"punctuation.bracket" = { fg = "overlay2" }
+"punctuation.delimiter" = { fg = "overlay2" }
+
+"markup.heading" = { fg = "blue", modifiers = ["bold"] }
+"markup.list" = { fg = "red" }
+"markup.bold" = { fg = "yellow", modifiers = ["bold"] }
+"markup.italic" = { fg = "mauve", modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "yellow", underline = { color = "yellow", style = "line" } }
+"markup.link.text" = { fg = "red" }
+"markup.quote" = { fg = "teal" }
+"markup.raw" = { fg = "green" }
+
+"diff.plus" = { fg = "green" }
+"diff.delta" = { fg = "blue" }
+"diff.delta.moved" = { fg = "blue" }
+"diff.minus" = { fg = "red" }
+
+"ui.gutter" = { fg = "overlay1" }
+"info" = { fg = "blue" }
+"hint" = { fg = "overlay2" }
+"debug" = { fg = "overlay2" }
+"warning" = { fg = "yellow" }
+"error" = { fg = "red" }
+
+"diagnostic.info" = { underline = { color = "blue", style = "dotted" } }
+"diagnostic.hint" = { underline = { color = "overlay2", style = "double_line" } }
+"diagnostic.debug" = { underline = { color = "overlay2", style = "dashed" } }
+"diagnostic.warning" = { underline = { color = "yellow", style = "curl" } }
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+
+[palette]
+# Catppuccin Mocha colors
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+base = "#1e1e2e"
+mantle = "#181825"
+crust = "#11111b"

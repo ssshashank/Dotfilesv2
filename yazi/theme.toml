@@ -1,0 +1,50 @@
+[manager]
+cwd = { fg = "#569cd6" }
+
+hovered         = { fg = "#ffffff", bg = "#094771" }
+preview_hovered = { underline = true }
+
+find_keyword  = { fg = "#ce9178", bold = true }
+find_position = { fg = "#569cd6", bold = true }
+
+marker_copied   = { fg = "#4ec9b0", bg = "#4ec9b0" }
+marker_cut      = { fg = "#f44747", bg = "#f44747" }
+marker_selected = { fg = "#569cd6", bg = "#569cd6" }
+
+tab_active   = { fg = "#ffffff", bg = "#1e1e1e" }
+tab_inactive = { fg = "#858585", bg = "#252526" }
+
+border_symbol = "│"
+border_style  = { fg = "#444444" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#444444", bg = "#252526" }
+
+mode_normal = { fg = "#1e1e1e", bg = "#569cd6", bold = true }
+mode_select = { fg = "#1e1e1e", bg = "#4ec9b0", bold = true }
+mode_unset  = { fg = "#1e1e1e", bg = "#ce9178", bold = true }
+
+progress_label  = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#569cd6", bg = "#252526" }
+progress_error  = { fg = "#f44747", bg = "#252526" }
+
+permissions_t = { fg = "#569cd6" }
+permissions_r = { fg = "#dcdcaa" }
+permissions_w = { fg = "#f44747" }
+permissions_x = { fg = "#4ec9b0" }
+permissions_s = { fg = "#858585" }
+
+[filetype]
+rules = [
+  { mime = "inode/directory", fg = "#ffffff" },
+  { mime = "*", fg = "#ffffff" },
+]
+
+[icon]
+conds = [
+  { if = "dir & hovered", text = "", fg = "#ffffff" },
+  { if = "dir",           text = "", fg = "#ffffff" },
+  { if = "!dir",          text = "", fg = "#ffffff" },
+]

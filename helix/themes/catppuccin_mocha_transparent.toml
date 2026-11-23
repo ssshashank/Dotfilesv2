@@ -6,10 +6,10 @@
 "ui.text" = { fg = "text" }
 "ui.text.focus" = { fg = "text" }
 "ui.menu" = { fg = "text" }
-"ui.menu.selected" = { fg = "text", modifiers = ["bold"] }
+"ui.menu.selected" = { fg = "base", modifiers = ["bold"] }
 "ui.menu.scroll" = { fg = "overlay1" }
-"ui.linenr" = { fg = "overlay1" }
-"ui.linenr.selected" = { fg = "text", modifiers = ["bold"] }
+"ui.linenr" = { fg = "surface2" }
+"ui.linenr.selected" = { fg = "lavender", modifiers = ["bold"] }
 "ui.popup" = { fg = "text" }
 "ui.window" = { fg = "overlay1" }
 "ui.selection" = { bg = "surface1" }
@@ -29,7 +29,7 @@
 "ui.cursorcolumn.secondary" = { bg = "surface0" }
 "ui.virtual.ruler" = { bg = "surface0" }
 "ui.virtual.whitespace" = { fg = "overlay1" }
-"ui.virtual.indent-guide" = { fg = "overlay1" }
+"ui.virtual.indent-guide" = { fg = "#3b4242" }
 "ui.virtual.inlay-hint" = { fg = "overlay2" }
 "ui.virtual.inlay-hint.parameter" = { fg = "overlay2" }
 "ui.virtual.inlay-hint.type" = { fg = "overlay2" }

@@ -1,10 +1,11 @@
-theme = "catppuccin_mocha_transparent"
+theme = "min_dark_transparent"
 
 [editor.statusline]
-left = ["mode", "spinner"]
-center = ["file-name"]
-right = ["position", "diagnostics", "selections", "file-type"]
-separator = " | "
+left = ["mode", "spinner", "file-name"]
+center = ["version-control"]
+right = ["position", "diagnostics", "selections", "file-type", "file-encoding"]
+# separator = " | "
+separator = ""
 
 [editor.statusline.mode]
 normal = "NORMAL"
@@ -14,20 +15,24 @@ select = "VISUAL"
 [editor]
 line-number = "relative"
 mouse = false
-# bufferline = "multiple"
+bufferline = "never"
 auto-format = true             # automatically run formatter on save
 completion-trigger-len = 1      # enable autocompletion after 1 char
 completion-replace = true       # replace text instead of inserting
 auto-completion = true          # enable auto-completion
 auto-info = true                # show signature help automatically
 insert-final-newline = true
+color-modes= true
+true-color = true
+# gutters = ["diagnostics", "line-numbers", "diff"]
 
 [editor.indent-guides]
-render = false
+render = true
+character = "╎"
 # character = "│"
-# skip-levels = 10 
-# tab-width = 10
-# unit = "\t"
+skip-levels = 1
+tab-width = 10
+unit = "\t"
 
 [editor.cursor-shape]
 insert = "bar"
@@ -35,6 +40,15 @@ normal = "block"
 select = "underline"
 
 [keys.normal]
+"{" = "goto_prev_paragraph"
+"}" = "goto_next_paragraph"
+C-f = [
+  ':sh rm -f /tmp/spf-file',
+  ':insert-output spf --chooser-file=/tmp/spf-file',
+  ':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':open %sh{cat /tmp/spf-file 2>/dev/null || echo ""}',
+  ':redraw',
+]
 C-n = [
   ':sh rm -f /tmp/unique-file',
   ':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-file',
@@ -46,3 +60,7 @@ esc = ["collapse_selection", "keep_primary_selection"]
 # "C-g" = [":new", ":insert-output lazygit", ":buffer-close!", ":redraw"]
 # "space" = { "g" = { "f" = ":format" } }                # <Space> g f → format buffer
 # "d" = { "d" = "kill_to_line_end" }       # dd → delete entire line
+
+[keys.select]
+"{" = "goto_prev_paragraph"
+"}" = "goto_next_paragraph"

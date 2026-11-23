@@ -1,0 +1,10 @@
+[[language]]
+name = "sql"
+language-servers = ["sql-language-server", "sqls"]
+
+[language-server.sql-language-server]
+command = "sql-language-server"
+args = ["up", "--method", "stdio"]
+
+[language-server.sqls]
+command = "sqls"

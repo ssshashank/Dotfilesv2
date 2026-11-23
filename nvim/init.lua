@@ -10,4 +10,5 @@ vim.g.loaded_netrwPlugin = 1
 require("config.key_bindings")
 require("config.vim_options")
 require("config.lazy")
+require("config.companion")
 

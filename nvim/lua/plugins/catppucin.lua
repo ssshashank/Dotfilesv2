@@ -92,6 +92,15 @@ return {
 					Title = { fg = colors.text, bg = colors.base, style = { "bold" } },
 					FloatTitle = { fg = colors.text, bg = colors.base, style = { "bold" } },
 
+					-- Neovim's embedded terminal (used by the dashboard's "Git Status"
+					-- pane) can't render a truly transparent/passthrough background —
+					-- it always paints a concrete color. Match Ghostty's own background
+					-- (see ~/.config/ghostty/config `background`) so the pane blends in
+					-- instead of showing as a solid black bar.
+					SnacksDashboardNormal = { fg = colors.text, bg = "#141414" },
+					SnacksDashboardTerminal = { fg = colors.text, bg = "#141414" },
+					SnacksDashboardTitle = { fg = colors.text, bg = "#141414", style = { "bold" } },
+
 					Whitespace = { fg = colors.overlay1, bg = "NONE" },
 					NonText = { fg = colors.overlay1, bg = "NONE" },
 

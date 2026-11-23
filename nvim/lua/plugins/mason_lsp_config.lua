@@ -56,7 +56,7 @@ return {
 						virtual_text = false,
 						signs = false,
 						underline = true,
-						update_in_insert = false,
+						update_in_insert = true,
 					}),
 				},
 			})
@@ -114,7 +114,6 @@ return {
 			vim.api.nvim_set_hl(0, "LspDiagnosticsDefaultInformation", { fg = "#51AFEF", bg = "#121212" })
 			vim.api.nvim_set_hl(0, "LspDiagnosticsDefaultHint", { fg = "#98BE65", bg = "#121212" })
 
-			vim.api.nvim_set_hl(0, "NormalFloat", { bg = "#121212" })
 			-- vim.api.nvim_set_hl(0, "FloatBorder", { fg = "#51AFEF", bg = "#141617" })
 		end,
 	},

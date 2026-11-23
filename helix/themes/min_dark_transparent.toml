@@ -1,0 +1,123 @@
+# Min Dark, ported from phibr0/zed-min-theme (https://github.com/phibr0/zed-min-theme)
+# "Min Dark (Solid)" palette, with a transparent UI background to match the
+# other themes in this config.
+
+"ui.background" = {}
+"ui.background.separator" = { fg = "border" }
+"ui.text" = { fg = "text" }
+"ui.text.focus" = { fg = "fg" }
+"ui.menu" = { fg = "text", bg = "surface" }
+"ui.menu.selected" = { fg = "fg", bg = "border", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "border" }
+"ui.linenr" = { fg = "line_number" }
+"ui.linenr.selected" = { fg = "fg", modifiers = ["bold"] }
+"ui.popup" = { fg = "text", bg = "surface" }
+"ui.popup.info" = { fg = "text", bg = "surface" }
+"ui.window" = { fg = "line_number", bg = "surface" }
+"ui.selection" = { bg = "selection" }
+"ui.statusline" = { fg = "text" }
+"ui.statusline.inactive" = { fg = "line_number" }
+"ui.statusline.normal" = { fg = "bg", bg = "accent" }
+"ui.statusline.insert" = { fg = "bg", bg = "created" }
+"ui.statusline.select" = { fg = "bg", bg = "warning" }
+"ui.bufferline" = { fg = "text", bg = "surface" }
+"ui.bufferline.active" = { fg = "black", bg = "orange_active", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "bg" }
+"ui.help" = { fg = "text" }
+"ui.cursor" = { fg = "bg", bg = "fg" }
+"ui.cursor.match" = { fg = "warning", underline = { color = "warning", style = "line" } }
+"ui.cursor.primary" = { fg = "bg", bg = "fg", modifiers = ["slow_blink"] }
+"ui.cursor.secondary" = { fg = "bg", bg = "text" }
+"ui.cursorline.primary" = { bg = "surface" }
+"ui.cursorline.secondary" = { bg = "surface" }
+"ui.cursorcolumn.primary" = { bg = "surface" }
+"ui.cursorcolumn.secondary" = { bg = "surface" }
+"ui.virtual.ruler" = { bg = "surface" }
+"ui.virtual.whitespace" = { fg = "border" }
+"ui.virtual.indent-guide" = { fg = "border" }
+"ui.virtual.inlay-hint" = { fg = "line_number" }
+"ui.virtual.inlay-hint.parameter" = { fg = "line_number" }
+"ui.virtual.inlay-hint.type" = { fg = "line_number" }
+"ui.virtual.wrap" = { fg = "border" }
+"ui.virtual.jump-label" = { fg = "accent", modifiers = ["bold", "underlined"] }
+
+"comment" = { fg = "comment" }
+"variable" = { fg = "fg" }
+"variable.other.member" = { fg = "text.literal" }
+"variable.builtin" = { fg = "keyword" }
+"variable.parameter" = { fg = "fg" }
+"constant" = { fg = "accent" }
+"constant.numeric" = { fg = "number" }
+"constant.character.escape" = { fg = "keyword" }
+"attribute" = { fg = "attribute" }
+"type" = { fg = "accent" }
+"type.builtin" = { fg = "accent" }
+"string" = { fg = "string" }
+"function" = { fg = "function" }
+"function.builtin" = { fg = "accent" }
+"constructor" = { fg = "function" }
+"special" = { fg = "accent" }
+"keyword" = { fg = "keyword" }
+"keyword.return" = { fg = "keyword" }
+"label" = { fg = "function" }
+"namespace" = { fg = "accent" }
+"operator" = { fg = "keyword" }
+"punctuation" = { fg = "punctuation" }
+"punctuation.bracket" = { fg = "punctuation" }
+"punctuation.delimiter" = { fg = "punctuation" }
+
+"markup.heading" = { fg = "accent", modifiers = ["bold"] }
+"markup.list" = { fg = "keyword" }
+"markup.bold" = { fg = "string", modifiers = ["bold"] }
+"markup.italic" = { fg = "function", modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link.url" = { fg = "string", underline = { color = "string", style = "line" } }
+"markup.link.text" = { fg = "keyword" }
+"markup.quote" = { fg = "text.literal" }
+"markup.raw" = { fg = "string" }
+
+"diff.plus" = { fg = "created" }
+"diff.delta" = { fg = "modified" }
+"diff.delta.moved" = { fg = "modified" }
+"diff.minus" = { fg = "deleted" }
+
+"ui.gutter" = { fg = "border" }
+"info" = { fg = "accent" }
+"hint" = { fg = "hint" }
+"debug" = { fg = "line_number" }
+"warning" = { fg = "warning" }
+"error" = { fg = "error" }
+
+"diagnostic.info" = { underline = { color = "accent", style = "dotted" } }
+"diagnostic.hint" = { underline = { color = "hint", style = "double_line" } }
+"diagnostic.debug" = { underline = { color = "line_number", style = "dashed" } }
+"diagnostic.warning" = { underline = { color = "warning", style = "curl" } }
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+
+[palette]
+# Min Dark (Solid) colors — phibr0/zed-min-theme
+bg = "#141414"
+surface = "#1A1A1A"
+border = "#2A2A2A"
+fg = "#F8F8F8"
+text = "#999999"
+line_number = "#727272"
+comment = "#888888"
+punctuation = "#D1D1D1"
+accent = "#79B8FF"
+keyword = "#FA7584"
+string = "#FFAB70"
+function = "#B392F1"
+attribute = "#B392F1"
+"text.literal" = "#E394DC"
+number = "#F8F8F8"
+created = "#6C9C77"
+modified = "#AB9775"
+deleted = "#F97583"
+warning = "#FFE62A"
+error = "#F97583"
+hint = "#969696"
+selection = "#0D284780"
+blue_active = "#5433FF"
+orange_active = "#DDA15E"
+black = "#000000"
